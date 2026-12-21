@@ -25,3 +25,5 @@ The first two commands after installation read saved outputs, recompute checks a
 
 ## Revised figures
 Run python plates.py and then python opening.py after check.py to reproduce the revised main figures and the mesh supplement (Fig. S3) in plates/. The original figures.py still supplies Figs. S1 and S2. The opening plate extrudes the actual 2D concentration field at shutoff through schematic depth. Its support, ions and arrows illustrate the boundary conditions. The profile panels use the computed outermost thickness row. Figure 3 in the revised set uses the same OFF minus ON convention with centreline profiles through the thickness. These scripts and all artwork use arrays and deterministic plotting commands, without image synthesis.
+
+Run python load_comparison.py for Figure 7. The derived table in plates/load.csv separates peak total ON compression over the sampled loading and rest history (MPa) from the peak OFF minus ON difference in rest (kPa). Times are relative to shutoff. The comparison refers to the mean on the central upper patch, not a global stress maximum.
